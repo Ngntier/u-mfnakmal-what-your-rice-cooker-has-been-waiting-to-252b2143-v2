@@ -11,6 +11,9 @@ for the last few words: seven years of perfect rice, one specific habit
 
 import os
 
+# Joke structure: seven-year setup (loyal service), toast contrast (the
+# owner's own failure), then the lid-check punchline — the one habit that
+# finally makes the cooker speak.
 LINE = (
     "Seven years I've cooked your rice perfectly while you burned the toast "
     "\u2014 and you still lift my lid to check."
